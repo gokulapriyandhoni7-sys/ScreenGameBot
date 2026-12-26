@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenAgent</string>
+    <string name="accessibility_service_label">ScreenAgent Touch Controller</string>
+    <string name="accessibility_service_description">Executes automated taps, holds, and swipes for ScreenAgent single-player game profiles and user-configured vision rules when explicitly started from the floating controller. Does not read window text or passwords.</string>
+    <string name="notification_channel_name">ScreenAgent Vision Service</string>
+    <string name="notification_channel_description">Keeps screen capture and floating game controls active while running.</string>
+</resources>
